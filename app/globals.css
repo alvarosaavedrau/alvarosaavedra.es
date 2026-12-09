@@ -1,0 +1,20 @@
+/*
+ * Tipografía: Nextra 4 incluye Tailwind 4 precompilado y expone sus tokens
+ * de tema como variables CSS con prefijo `x` (p. ej. --x-font-sans).
+ * Añadimos un token de familia "display" para títulos; el texto corrido
+ * sigue usando la sans neutra del tema (--x-font-sans).
+ */
+:root {
+  --x-font-display: var(--font-display), Georgia, 'Times New Roman', serif;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--x-font-display);
+  font-optical-sizing: auto;
+  letter-spacing: -0.01em;
+}

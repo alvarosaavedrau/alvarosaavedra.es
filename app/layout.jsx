@@ -2,6 +2,14 @@ import { Footer, Layout, Navbar } from 'nextra-theme-docs'
 import { Head } from 'nextra/components'
 import { getPageMap } from 'nextra/page-map'
 import 'nextra-theme-docs/style.css'
+import { Newsreader } from 'next/font/google'
+import './globals.css'
+
+const display = Newsreader({
+  subsets: ['latin'],
+  variable: '--font-display',
+  display: 'swap'
+})
 
 const BASE_URL = 'https://alvarosaavedra.es'
 const SITE_NAME = 'Álvaro Saavedra de la Peña'
@@ -54,7 +62,7 @@ export default async function RootLayout({ children }) {
   )
 
   return (
-    <html lang="es" dir="ltr" suppressHydrationWarning>
+    <html lang="es" dir="ltr" className={display.variable} suppressHydrationWarning>
       <Head faviconGlyph="☁️" color={{ hue: 0, saturation: 0 }} />
       <body>
         <Layout
