@@ -72,7 +72,7 @@ export default async function RootLayout({ children }) {
           docsRepositoryBase="https://github.com/alvarosaavedrau/alvarosaavedra.es"
           editLink={false}
           feedback={{
-            content: 'Dame feedback en GitHub 🔗',
+            content: 'Dame feedback en GitHub',
             labels: 'feedback'
           }}
           toc={{
